@@ -16,6 +16,7 @@ a {
 /* main content */
 #content {
     width: 900px;
+    margin: 0 auto;
 }
 
 /* navigation header menu */
@@ -29,12 +30,12 @@ main {
     background-color: #e8e8d9;
     padding: 10px;
 }
-/* main content title */
+/* main content - title */
 main > h1 {
     color: #828271;
-    font-size: 1.2em;
+    font-size: 1.3em;
 }
-/* main content text */
+/* main content - text */
 main > p {
     margin-top: 15px;
     margin-bottom: 10px;
