@@ -23,3 +23,21 @@ header > nav {
     background-color: #c5c5b2;
     padding: 20px;
 }
+
+/* main content */
+main {
+    background-color: #e8e8d9;
+    padding: 10px;
+}
+/* main content title */
+main > h1 {
+    color: #828271;
+    font-size: 1.2em;
+}
+/* main content text */
+main > p {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    margin: 15px 0 10px 0;
+    line-height: 17pt;
+}
