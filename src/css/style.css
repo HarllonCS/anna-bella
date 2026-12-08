@@ -41,3 +41,9 @@ main > p {
     margin: 15px 0 10px 0;
     line-height: 17pt;
 }
+
+/* footer */
+footer {
+    text-align: center;
+    padding: 15px 0;
+}
